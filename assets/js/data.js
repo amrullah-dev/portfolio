@@ -13,14 +13,14 @@ window.PORTFOLIO_DATA = {
 
   // accent: "orange" | "sky"
   skills: [
-    { name: "Laravel", icon: "layers", level: 95, accent: "orange" },
-    { name: "PHP", icon: "code", level: 95, accent: "sky" },
-    { name: "Python", icon: "analytics", level: 88, accent: "orange" },
-    { name: "JavaScript", icon: "javascript", level: 85, accent: "orange" },
-    { name: "MySQL / SQL", icon: "database", level: 92, accent: "sky" },
-    { name: "RESTful API", icon: "api", level: 94, accent: "orange" },
-    { name: "MCP Server", icon: "hub", level: 85, accent: "sky" },
-    { name: "HTML / CSS / PWA", icon: "devices", level: 90, accent: "orange" },
+    { name: "Laravel", icon: "layers", level: 85, accent: "orange" },
+    { name: "PHP", icon: "code", level: 85, accent: "sky" },
+    { name: "React / Next.js", icon: "deployed_code", level: 70, accent: "orange" },
+    { name: "JavaScript", icon: "javascript", level: 75, accent: "orange" },
+    { name: "MySQL / SQL", icon: "database", level: 80, accent: "sky" },
+    { name: "RESTful API", icon: "api", level: 80, accent: "orange" },
+    { name: "MCP Server", icon: "hub", level: 65, accent: "sky" },
+    { name: "HTML / CSS", icon: "devices", level: 85, accent: "orange" },
   ],
 
   // demoUrl is optional: without it the card only shows the Code button.
