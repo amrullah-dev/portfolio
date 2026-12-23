@@ -343,6 +343,12 @@
       frame = requestAnimationFrame(step);
     }
 
+    function scrollToSection(target) {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      const y = target.id === "home" ? 0 : target.getBoundingClientRect().top + window.scrollY - headerOffset();
+      scrollToY(Math.min(Math.max(0, y), max));
+    }
+
     // The user takes over as soon as they scroll themselves.
     ["wheel", "touchstart", "keydown"].forEach((type) => window.addEventListener(type, stop, { passive: true }));
 
@@ -355,14 +361,18 @@
       if (!target) return;
 
       e.preventDefault();
-      const max = document.documentElement.scrollHeight - window.innerHeight;
-      const y = id === "home" ? 0 : target.getBoundingClientRect().top + window.scrollY - headerOffset();
-      scrollToY(Math.min(Math.max(0, y), max));
+      scrollToSection(target);
 
       if (location.hash !== `#${id}`) history.pushState(null, "", `#${id}`);
       // Move keyboard focus to the section without jumping.
       if (!target.hasAttribute("tabindex")) target.setAttribute("tabindex", "-1");
       target.focus({ preventScroll: true });
+    });
+
+    // Scroll restoration is manual (see index.html), so back/forward scrolls to the section here.
+    window.addEventListener("popstate", () => {
+      const target = document.getElementById(decodeURIComponent(location.hash.slice(1)) || "home");
+      if (target) scrollToSection(target);
     });
   }
 

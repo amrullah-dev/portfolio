@@ -692,7 +692,7 @@ p {
   color: var(--slate-muted);
   margin-top: var(--g-xs);
   display: -webkit-box;
-  -webkit-line-clamp: 2;
+  -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
@@ -729,6 +729,10 @@ p {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: var(--g-sm);
+}
+
+.project__actions .btn:only-child {
+  grid-column: 1 / -1;
 }
 
 .project__actions .btn--secondary {

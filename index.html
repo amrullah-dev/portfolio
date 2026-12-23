@@ -16,6 +16,17 @@
       document.documentElement.classList.add("js");
       if (localStorage.getItem("theme") === "light") document.documentElement.setAttribute("data-theme", "light");
     } catch (e) { /* storage unavailable: keep default dark theme */ }
+
+    // On refresh, start from the top: never restore the old scroll position and drop the #section hash.
+    // Shared links such as /#projects still open at their section, and back/forward between
+    // sections is handled in animations.js (initSmoothScroll).
+    history.scrollRestoration = "manual";
+    (function () {
+      const [navigation] = performance.getEntriesByType("navigation");
+      if (navigation && navigation.type === "reload" && location.hash) {
+        history.replaceState(null, "", location.pathname + location.search);
+      }
+    })();
   </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -132,8 +143,8 @@
           </p>
 
           <div class="stats">
-            <div class="stat" data-reveal="up"><span class="stat__value" data-count="4" data-suffix="+">4+</span><span class="stat__label">Years Coding</span></div>
-            <div class="stat" data-reveal="up"><span class="stat__value" data-count="15" data-suffix="+">15+</span><span class="stat__label">Projects Built</span></div>
+            <div class="stat" data-reveal="up"><span class="stat__value" data-count="1" data-suffix="+">1+</span><span class="stat__label">Years Coding</span></div>
+            <div class="stat" data-reveal="up"><span class="stat__value" data-count="10" data-suffix="+">10+</span><span class="stat__label">Projects Built</span></div>
             <div class="stat" data-reveal="up"><span class="stat__value">BNSP</span><span class="stat__label">Certified Analyst</span></div>
           </div>
 

@@ -101,6 +101,9 @@
       const codeBtn = el("a", { ...linkAttrs(project.codeUrl), class: "btn btn--secondary btn--rect" });
       codeBtn.innerHTML = GITHUB_SVG;
       codeBtn.append(el("span", {}, "Code"));
+      const demoBtn = project.demoUrl
+        ? el("a", { ...linkAttrs(project.demoUrl), class: "btn btn--primary btn--rect" }, "Live Demo")
+        : null;
 
       grid.append(
         el(
@@ -125,7 +128,7 @@
               "footer",
               { class: "project__actions" },
               codeBtn,
-              el("a", { ...linkAttrs(project.demoUrl), class: "btn btn--primary btn--rect" }, "Live Demo")
+              demoBtn
             )
           )
         )

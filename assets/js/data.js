@@ -4,11 +4,10 @@
  */
 window.PORTFOLIO_DATA = {
   profile: {
-    // TODO: ganti dengan email & link asli.
-    email: "you@example.com",
-    github: "https://github.com",
-    linkedin: "https://linkedin.com",
-    instagram: "https://instagram.com",
+    email: "muhammadamrullah121212@gmail.com",
+    github: "https://github.com/amrullah-dev",
+    linkedin: "https://www.linkedin.com/in/muhammad-amrullah-310850401/",
+    instagram: "https://instagram.com/_mhmdamrullah_",
     cvUrl: "#", // contoh: "assets/cv/M-Amrullah-CV.pdf"
   },
 
@@ -24,33 +23,33 @@ window.PORTFOLIO_DATA = {
     { name: "HTML / CSS / PWA", icon: "devices", level: 90, accent: "orange" },
   ],
 
+  // demoUrl is optional: without it the card only shows the Code button.
   projects: [
     {
-      title: "Company Internal ERP & Reporting",
+      title: "Fertilizer Distribution Forecasting",
       description:
-        "Enterprise resource portal featuring role-based Auth, Email OTP verification, and automated PDF & Excel reporting.",
+        "Manages fertilizer stock and distribution, with Theta demand forecasts.",
       tags: ["Laravel", "MySQL"],
-      image: "assets/img/projects/erp-reporting.png",
-      codeUrl: "https://github.com",
-      demoUrl: "#contact",
+      image: "assets/img/projects/prediksi-pupuk.png",
+      codeUrl: "https://github.com/amrullah-dev/prediksi-pupuk",
     },
     {
-      title: "Subsidized Fertilizer Forecasting",
+      title: "KALCER.EXE Web Comic",
       description:
-        "Time-series demand forecasting platform comparing Theta, Croston, and Weighted Moving Average (WMA) accuracy.",
-      tags: ["Python", "MySQL"],
-      image: "assets/img/projects/fertilizer-forecasting.png",
-      codeUrl: "https://github.com",
-      demoUrl: "#contact",
+        "Comic site about an anti-stiff programmer, with a reader and admin panel.",
+      tags: ["PHP", "MySQL", "JavaScript"],
+      image: "assets/img/projects/kalcer-exe.png",
+      codeUrl: "https://github.com/amrullah-dev/kalcer-exe",
+      demoUrl: "https://kalcer.gt.tc/",
     },
     {
-      title: "Bus & Travel MCP Server",
+      title: "Kelana Senja 3D Travel Site",
       description:
-        "Model Context Protocol server automating intercity route lookups, seat availability checks, and schedule queries.",
-      tags: ["MCP", "Python"],
-      image: "assets/img/projects/bus-travel-mcp.png",
-      codeUrl: "https://github.com",
-      demoUrl: "#contact",
+        "Bus travel page with a scroll-driven 3D world and WhatsApp booking.",
+      tags: ["Next.js", "TypeScript", "Three.js"],
+      image: "assets/img/projects/kelana-senja.webp",
+      codeUrl: "https://github.com/amrullah-dev/kelana-senja",
+      demoUrl: "https://kelana-senja-3lkn.vercel.app/",
     },
   ],
 };
