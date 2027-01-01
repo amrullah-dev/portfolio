@@ -26,12 +26,13 @@ window.PORTFOLIO_DATA = {
   // demoUrl is optional: without it the card only shows the Code button.
   projects: [
     {
-      title: "Fertilizer Distribution Forecasting",
+      title: "Skor Kesialan Web Novel",
       description:
-        "Manages fertilizer stock and distribution, with Theta demand forecasts.",
-      tags: ["Laravel", "MySQL"],
-      image: "assets/img/projects/prediksi-pupuk.png",
-      codeUrl: "https://github.com/amrullah-dev/prediksi-pupuk",
+        "Campus rom-com novel site with saved reading progress and chapters synced from Notion.",
+      tags: ["Next.js", "TypeScript", "Tailwind CSS"],
+      image: "assets/img/projects/skor-kesialan.webp",
+      codeUrl: "https://github.com/amrullah-dev/skor-kesialan",
+      demoUrl: "https://skor-kesialan.vercel.app",
     },
     {
       title: "KALCER.EXE Web Comic",
