@@ -1084,15 +1084,6 @@ p {
   rotate: -10deg;
 }
 
-/* ---------- Magnetic buttons ---------- */
-[data-magnetic] {
-  transition:
-    background-color var(--t-state),
-    border-color var(--t-state),
-    color var(--t-state),
-    translate 250ms var(--ease-out-expo);
-}
-
 /* ---------- Responsive ---------- */
 @media (max-width: 1023px) {
   .hero__text,

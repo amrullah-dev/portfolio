@@ -7,7 +7,6 @@
  *   data-intro                                   animate in on page load, in DOM order
  *   data-count="15" data-suffix="+"              count up from 0 when visible
  *   data-parallax-scope                          container whose .figure follows the pointer
- *   data-magnetic                                button that leans toward the pointer
  *   a[href="#id"]                                  scrolls smoothly to the section (JS, not CSS)
  */
 (function () {
@@ -295,23 +294,7 @@
     });
   }
 
-  /* ---------- 7. Magnetic buttons ---------- */
-  function initMagnetic() {
-    const STRENGTH = 0.25;
-    document.querySelectorAll("[data-magnetic]").forEach((btn) => {
-      btn.addEventListener("pointermove", (e) => {
-        const rect = btn.getBoundingClientRect();
-        const dx = (e.clientX - (rect.left + rect.width / 2)) * STRENGTH;
-        const dy = (e.clientY - (rect.top + rect.height / 2)) * STRENGTH;
-        btn.style.translate = `${dx}px ${dy}px`;
-      });
-      btn.addEventListener("pointerleave", () => {
-        btn.style.translate = "";
-      });
-    });
-  }
-
-  /* ---------- 8. Smooth scroll for in-page links (navbar, buttons, footer) ---------- */
+  /* ---------- 7. Smooth scroll for in-page links (navbar, buttons, footer) ---------- */
   function initSmoothScroll() {
     const nav = document.querySelector(".nav");
     let frame = 0;
@@ -390,6 +373,5 @@
     initTilt();
     initCharacterTracking();
     initBadgeHover();
-    initMagnetic();
   }
 })();
