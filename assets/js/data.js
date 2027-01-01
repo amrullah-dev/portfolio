@@ -8,7 +8,7 @@ window.PORTFOLIO_DATA = {
     github: "https://github.com/amrullah-dev",
     linkedin: "https://www.linkedin.com/in/muhammad-amrullah-310850401/",
     instagram: "https://instagram.com/_mhmdamrullah_",
-    cvUrl: "#", // contoh: "assets/cv/M-Amrullah-CV.pdf"
+    cvUrl: "assets/cv/Muhammad-Amrullah-CV.pdf",
   },
 
   // accent: "orange" | "sky"
