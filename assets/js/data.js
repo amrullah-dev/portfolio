@@ -50,7 +50,7 @@ window.PORTFOLIO_DATA = {
       tags: ["Next.js", "TypeScript", "Three.js"],
       image: "assets/img/projects/kelana-senja.webp",
       codeUrl: "https://github.com/amrullah-dev/kelana-senja",
-      demoUrl: "https://kelana-senja-3lkn.vercel.app/",
+      demoUrl: "https://kelana-senja.vercel.app/",
     },
   ],
 };
